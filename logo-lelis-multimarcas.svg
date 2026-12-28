@@ -1,0 +1,13 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 650" role="img" aria-labelledby="title desc">
+  <title id="title">Lellis Multimarcas</title>
+  <desc id="desc">Emblema hexagonal LM e nome Lellis Multimarcas em dourado sobre fundo branco.</desc>
+  <rect width="600" height="650" fill="#fff"/>
+  <g fill="none" stroke="#B8914A" stroke-linejoin="round">
+    <path d="M300 35 468 132v194L300 423 132 326V132Z" stroke-width="13"/>
+    <path d="M300 74 434 151v155L300 383 166 306V151Z" stroke-width="3"/>
+  </g>
+  <path d="M211 164v139h57v30h-89V164Zm96 0h28l55 68 54-68h29v169h-38V225l-45 56h-25l-45-56v108h-38V164Z" fill="#B8914A"/>
+  <text x="300" y="515" text-anchor="middle" fill="#B8914A" font-family="Arial,sans-serif" font-size="91" font-weight="500" letter-spacing="10">LELLIS</text>
+  <path d="M74 570h100m252 0h100" stroke="#B8914A" stroke-width="3"/>
+  <text x="300" y="580" text-anchor="middle" fill="#80602A" font-family="Arial,sans-serif" font-size="22" font-weight="500" letter-spacing="10">MULTIMARCAS</text>
+</svg>
