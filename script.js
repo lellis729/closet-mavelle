@@ -12,7 +12,8 @@ const products = [
  {id:5,name:"Bermuda jeans",category:"Moda Feminina",price:99.90,images:["/img/bermuda-jeans.jpg","/img/bermuda-jeans-2.jpg","/img/bermuda-jeans-3.jpg"],sizes:["36","38","40","42","44","46"]},
  {id:6,name:"Jaqueta corta-vento",category:"Moda Feminina",price:179.90,images:["/img/jaqueta-corta-vento.jpg","/img/jaqueta-corta-vento-2.jpg","/img/jaqueta-corta-vento-3.jpg"],sizes:["P","M","G","GG"]},
 
- {id:22,name:"MACACÃO PREMIUM COM BOJO",category:"Moda Fitness",price:139.99,color:"Marrom",images:["conjunto-fitness-marrom.jpeg","conjunto-fitness-marrom-costas.jpeg"],sizes:["P","M","G"]},];
+ {id:22,name:"MACACÃO PREMIUM COM BOJO",category:"Moda Fitness",price:139.99,color:"Marrom",images:["conjunto-fitness-marrom.jpeg","conjunto-fitness-marrom-costas.jpeg"],sizes:["P","M","G"]},
+ {id:23,name:"CONJUNTO TOP X NAS COSTAS COM BOJO",category:"Moda Fitness",price:129.99,color:"Azul com detalhes amarelos",images:["conjunto-top-x-costas-azul.jpeg","conjunto-top-x-costas-azul-2.jpeg"],sizes:["P","M","G"]},];
 const categoryFilters=["Tudo","Moda Feminina","Moda Fitness"];
 const grid=document.querySelector("#product-grid"),filters=document.querySelector("#filters"),searchInput=document.querySelector("#search"),emptyState=document.querySelector("#empty-state");
 const conveyorTrack=document.querySelector("#conveyor-track");
