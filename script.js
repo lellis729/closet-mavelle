@@ -13,7 +13,8 @@ const products = [
  {id:6,name:"Jaqueta corta-vento",category:"Moda Feminina",price:179.90,images:["/img/jaqueta-corta-vento.jpg","/img/jaqueta-corta-vento-2.jpg","/img/jaqueta-corta-vento-3.jpg"],sizes:["P","M","G","GG"]},
 
  {id:22,name:"MACACÃO PREMIUM COM BOJO",category:"Moda Fitness",price:139.99,color:"Marrom",images:["conjunto-fitness-marrom.jpeg","conjunto-fitness-marrom-costas.jpeg"],sizes:["P","M","G"]},
- {id:23,name:"CONJUNTO TOP X NAS COSTAS COM BOJO",category:"Moda Fitness",price:129.99,color:"Azul com detalhes amarelos",images:["conjunto-top-x-costas-azul.jpeg","conjunto-top-x-costas-azul-2.jpeg"],sizes:["P","M","G"]},];
+ {id:23,name:"CONJUNTO TOP X NAS COSTAS COM BOJO",category:"Moda Fitness",price:129.99,color:"Azul com detalhes amarelos",images:["conjunto-top-x-costas-azul.jpeg","conjunto-top-x-costas-azul-2.jpeg"],sizes:["P","M","G"]},
+ {id:24,name:"Conjunto Duda (short)",category:"Moda Fitness",price:null,images:["img/conjunto-duda-marrom-vermelho.webp","img/conjunto-duda-preto-bege.webp","img/conjunto-duda-grafite-telha.webp","img/conjunto-duda-lilas.webp","img/conjunto-duda-verde-rosa.webp","img/conjunto-duda-grafite-bege.webp","img/conjunto-duda-turquesa-frente.webp","img/conjunto-duda-grafite-lilas.webp","img/conjunto-duda-marrom-bege.webp"],sizes:["P","M","G","GG"]},];
 const categoryFilters=["Tudo","Moda Feminina","Moda Fitness"];
 const grid=document.querySelector("#product-grid"),filters=document.querySelector("#filters"),searchInput=document.querySelector("#search"),emptyState=document.querySelector("#empty-state");
 const conveyorWindow=document.querySelector("#conveyor-window"),conveyorTrack=document.querySelector("#conveyor-track");
