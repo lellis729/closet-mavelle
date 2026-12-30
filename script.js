@@ -33,6 +33,7 @@ products.push({id:39,name:"Conjunto Nula Manga (short)",category:"Moda Fitness",
 products.push({id:40,name:"Short Liso",category:"Moda Fitness",price:null,color:"Preto",images:["img/short-liso-01.webp?v=1","img/short-liso-02.webp?v=1"],sizes:["P","M","G","GG"]});
 products.push({id:41,name:"Calça Lisa",category:"Moda Fitness",price:null,color:"Preto",images:["img/calca-lisa-01.webp?v=1","img/calca-lisa-02.webp?v=1"],sizes:["P","M","G","GG"]});
 products.push({id:42,name:"Top Liso",category:"Moda Fitness",price:null,images:["img/top-liso-01.webp?v=1","img/top-liso-02.webp?v=1"],colorVariants:[{name:"Preto",imageIndices:[0]},{name:"Pink",imageIndices:[1]}],sizes:["P","M","G","GG"]});
+products.push({id:43,name:"Blusa Cropped Tule",category:"Moda Fitness",price:null,color:"Verde-sálvia",images:["img/blusa-cropped-tule-01.webp?v=1","img/blusa-cropped-tule-02.webp?v=1"],sizes:["P","M","G","GG"]});
 const categoryFilters=["Tudo","Moda Feminina","Moda Fitness"];
 const grid=document.querySelector("#product-grid"),filters=document.querySelector("#filters"),searchInput=document.querySelector("#search"),emptyState=document.querySelector("#empty-state");
 const conveyorWindow=document.querySelector("#conveyor-window"),conveyorTrack=document.querySelector("#conveyor-track");
