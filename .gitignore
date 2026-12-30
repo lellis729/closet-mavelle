@@ -1,0 +1,15 @@
+# Credenciais e segredos locais
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials.json
+service-account*.json
+
+# Arquivos gerados por ferramentas
+node_modules/
+dist/
+coverage/
+.DS_Store
+Thumbs.db
