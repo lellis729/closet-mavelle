@@ -112,3 +112,4 @@ welcomeButton.addEventListener("click",enterStore);nameInput.addEventListener("k
 
 
 
+products.push({id:28,name:"Macac\u00e3o",category:"Moda Fitness",price:null,images:Array.from({length:15},(_,i)=>`img/macacao-${String(i+1).padStart(2,"0")}.webp`),colorVariants:[{name:"Roxo",imageIndices:[0]},{name:"Vinho",imageIndices:[1]},{name:"Verde",imageIndices:[2]},{name:"Taupe",imageIndices:[3]},{name:"Pink",imageIndices:[4]},{name:"Marrom",imageIndices:[5]},{name:"Terracota",imageIndices:[6]},{name:"Lil\u00e1s",imageIndices:[7,14]},{name:"Vermelho",imageIndices:[8]},{name:"Azul-royal",imageIndices:[9]},{name:"Laranja-avermelhado",imageIndices:[10]},{name:"Grafite",imageIndices:[11]},{name:"Verde-oliva",imageIndices:[12]},{name:"Preto",imageIndices:[13]}],sizes:["P","M","G","GG"]});
