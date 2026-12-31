@@ -5,14 +5,6 @@ const WHATSAPP_NUMBER = "5562985447085";
 // sizes vazio significa produto sem tamanho (óculos e perfumes).
 // For color options, use colorVariants: [{name:"Label",imageIndices:[0]}]. Indices match each product's images array.
 const products = [
- {id:20,name:"Conjunto linho ano novo",category:"Moda Feminina",price:230.00,images:["conjunto-linho-ano-novo.jpg","conjunto-linho-ano-novo-2.jpg"],sizes:["P","M","G","GG"]},
- {id:1,name:"Camiseta oversized preta",category:"Moda Feminina",price:69.90,images:["/img/camiseta-oversized-preta.jpg","/img/camiseta-oversized-preta-2.jpg","/img/camiseta-oversized-preta-3.jpg"],sizes:["P","M","G","GG"]},
- {id:2,name:"Camisa polo branca",category:"Moda Feminina",price:89.90,images:["/img/camisa-polo-branca.jpg","/img/camisa-polo-branca-2.jpg","/img/camisa-polo-branca-3.jpg"],sizes:["P","M","G","GG"]},
- {id:3,name:"Moletom com capuz cinza",category:"Moda Feminina",price:149.90,images:["/img/moletom-capuz-cinza.jpg","/img/moletom-capuz-cinza-2.jpg","/img/moletom-capuz-cinza-3.jpg"],sizes:["P","M","G","GG"]},
- {id:4,name:"Calça cargo bege",category:"Moda Feminina",price:139.90,images:["/img/calca-cargo-bege.jpg","/img/calca-cargo-bege-2.jpg","/img/calca-cargo-bege-3.jpg"],sizes:["36","38","40","42","44","46"]},
- {id:5,name:"Bermuda jeans",category:"Moda Feminina",price:99.90,images:["/img/bermuda-jeans.jpg","/img/bermuda-jeans-2.jpg","/img/bermuda-jeans-3.jpg"],sizes:["36","38","40","42","44","46"]},
- {id:6,name:"Jaqueta corta-vento",category:"Moda Feminina",price:179.90,images:["/img/jaqueta-corta-vento.jpg","/img/jaqueta-corta-vento-2.jpg","/img/jaqueta-corta-vento-3.jpg"],sizes:["P","M","G","GG"]},
-
  {id:22,name:"MACACÃO PREMIUM COM BOJO",category:"Moda Fitness",price:139.99,color:"Marrom",images:["conjunto-fitness-marrom.jpeg","conjunto-fitness-marrom-costas.jpeg"],sizes:["P","M","G"]},
  {id:23,name:"CONJUNTO TOP X NAS COSTAS COM BOJO",category:"Moda Fitness",price:129.99,color:"Azul com detalhes amarelos",images:["conjunto-top-x-costas-azul.jpeg","conjunto-top-x-costas-azul-2.jpeg"],sizes:["P","M","G"]},
  {id:24,name:"Conjunto Duda Shorts",category:"Moda Fitness",price:null,images:["img/conjunto-duda-marrom-vermelho.webp","img/conjunto-duda-preto-bege.webp","img/conjunto-duda-grafite-telha.webp","img/conjunto-duda-lilas.webp","img/conjunto-duda-verde-rosa.webp","img/conjunto-duda-grafite-bege.webp","img/conjunto-duda-turquesa-frente.webp","img/conjunto-duda-grafite-lilas.webp","img/conjunto-duda-marrom-bege.webp"],colors:["Marrom e vermelho","Preto e bege","Grafite e telha","Lilás","Verde e rosa","Grafite e bege","Turquesa","Grafite e lilás","Marrom e bege"],sizes:["P","M","G","GG"]},];
