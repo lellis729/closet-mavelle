@@ -7,7 +7,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="icon" type="image/jpeg" href="logo-closet-mavelle.jpeg">
-  <link rel="stylesheet" href="style.css?v=10"><script src="script.js?v=30" defer></script>
+  <link rel="stylesheet" href="style.css?v=16"><script src="script.js?v=33" defer></script>
 </head>
 <body>
   <!-- Tela de boas-vindas: permanece visível até a ação de compra. -->
@@ -35,6 +35,10 @@
     <button class="identity-edit" id="edit-identity" type="button">Editar identificação</button><button class="cart-trigger" id="open-cart" aria-label="Abrir carrinho, 0 itens"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h2l2.1 10.1a2 2 0 0 0 2 1.6h7.8a2 2 0 0 0 1.9-1.4L21 8H6M9 20h.01M17 20h.01"/></svg><span class="cart-label">BAG</span><b class="cart-count" id="cart-count">0</b></button>
   </header>
   <main id="inicio">
+    <section class="hero" aria-label="Banner da Closet Mavelle">
+      <img class="hero-banner" src="img/WhatsApp%20Image%202026-12-31%20at%2010.22.03.jpeg" alt="Banner original da Closet Mavelle com cinco modelos, logo e chamada Peças para o seu dia.">
+      <a class="hero-shop-hotspot" href="#colecao" aria-label="Ver produtos"></a>
+    </section>
     <!-- Apresentação direta da loja e do catálogo. -->
     <section class="product-conveyor" aria-labelledby="conveyor-title">
       <div class="conveyor-heading"><div><p class="eyebrow">SELEÇÃO CLOSET MAVELLE</p><h2 id="conveyor-title">Peças em <span>movimento.</span></h2></div><a href="#colecao">Ver coleção <span aria-hidden="true">↗</span></a></div>
@@ -42,7 +46,6 @@
         <div class="conveyor-track" id="conveyor-track"></div>
       </div>
     </section>
-    <section class="hero"><div class="hero-content"><p class="eyebrow">CLOSET MAVELLE</p><h1>Peças para<br><span>o seu dia.</span></h1><p class="hero-text">Moda feminina para o seu dia. Encontre uma peça e veja os detalhes.</p><a class="button button-lime" href="#colecao">Ver produtos <span aria-hidden="true">↘</span></a></div><div class="hero-note"><span class="hero-note-line"></span><p>Seleção de roupas<br>e acessórios</p></div></section>
     <div class="ticker" aria-label="Categorias da loja"><span>MODA FEMININA</span><i>·</i><span>MODA FITNESS</span></div>
     <section class="shop-section" id="colecao">
       <div class="section-heading reveal"><div><p class="eyebrow">CATÁLOGO</p><h2>Encontre uma<br><span>boa peça.</span></h2></div><p class="section-aside">Veja modelos, preços<br>e tamanhos disponíveis.</p></div>
@@ -51,8 +54,20 @@
     </section>
     <section class="manifesto reveal" id="sobre"><div class="manifesto-mark">L</div><div><p class="eyebrow">ATENDIMENTO</p><h2>Tem dúvida?<br><em>Fale com a loja.</em></h2><p>Consulte disponibilidade, tamanhos e entrega pelo WhatsApp.</p></div></section>
     <section class="contact-section reveal" id="contato"><p class="eyebrow">CHEGA JUNTO</p><h2>Vamos ajudar<br>na sua escolha<span>.</span></h2><p>Consulte disponibilidade e tire suas dúvidas com a loja.</p><a class="button button-outline" href="#contato" id="contact-whatsapp" target="_blank" rel="noreferrer">WhatsApp (preencher número) <span>↗</span></a></section>
+    <section class="instagram-section reveal" id="instagram" aria-labelledby="instagram-title">
+      <div class="instagram-content">
+        <p class="eyebrow">CLOSET MAVELLE</p>
+        <h2 id="instagram-title">SIGA NOSSO <span>INSTAGRAM</span></h2>
+        <p class="instagram-description">Acompanhe nossas novidades, lançamentos e inspirações de looks.</p>
+        <a class="instagram-handle" href="https://www.instagram.com/closetmavelle/" target="_blank" rel="noopener noreferrer" aria-label="Abrir perfil oficial @closetmavelle no Instagram">@closetmavelle</a>
+        <a class="instagram-button" href="https://www.instagram.com/closetmavelle/" target="_blank" rel="noopener noreferrer">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle class="instagram-icon-dot" cx="17.5" cy="6.8" r="1"/></svg>
+          <span>SEGUIR NO INSTAGRAM</span><span class="instagram-arrow" aria-hidden="true">↗</span>
+        </a>
+      </div>
+    </section>
   </main>
-  <footer><a class="footer-brand" href="#inicio">CLOSET MAVELLE</a><p>Closet Mavelle · <span id="year"></span></p><a href="#inicio">VOLTAR AO TOPO ↑</a></footer>
+  <footer><a class="footer-brand" href="#inicio">CLOSET MAVELLE</a><p>Closet Mavelle · <span id="year"></span></p><div class="footer-links"><a class="footer-instagram" href="https://www.instagram.com/closetmavelle/" target="_blank" rel="noopener noreferrer" aria-label="Instagram oficial @closetmavelle"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle class="instagram-icon-dot" cx="17.5" cy="6.8" r="1"/></svg><span>INSTAGRAM</span></a><a href="#inicio">VOLTAR AO TOPO ↑</a></div></footer>
   <!-- Gaveta de compras com subtotal e ação de pedido. -->
   <div class="drawer-backdrop" id="drawer-backdrop"></div><aside class="cart-drawer" id="cart-drawer" aria-label="Seu carrinho" aria-hidden="true"><div class="drawer-head"><div><p class="eyebrow">SEU PEDIDO</p><h2>Carrinho <span id="drawer-count">(0)</span></h2></div><button class="close-drawer" id="close-cart" aria-label="Fechar carrinho">×</button></div><div class="cart-items" id="cart-items"><div class="cart-empty"><p>Seu carrinho está vazio.</p></div></div><div class="drawer-footer"><div class="total-row"><span>Subtotal</span><strong id="cart-total">R$ 0,00</strong></div><p class="shipping-note">Consulte entrega e disponibilidade pelo WhatsApp.</p><button class="button button-lime checkout-button" id="checkout">FINALIZAR PEDIDO PELO WHATSAPP <span aria-hidden="true">↗</span></button></div></aside><div class="toast" id="toast" role="status" aria-live="polite"></div>
   <!-- Janela de produto: galeria, opções de tamanho e ação de compra. -->
@@ -63,6 +78,16 @@
     <div class="lightbox-stage" id="lightbox-stage"><img id="lightbox-image" alt=""></div>
     <button class="lightbox-arrow lightbox-next" id="lightbox-next" type="button" aria-label="Próxima foto">›</button>
     <div class="lightbox-toolbar"><button id="lightbox-reset" type="button" aria-label="Voltar ao tamanho original">1×</button><span id="lightbox-counter"></span></div>
+  </div>
+  <div class="order-share-backdrop" id="order-share-backdrop" aria-hidden="true">
+    <section class="order-share-dialog" role="dialog" aria-modal="true" aria-labelledby="order-share-title">
+      <button class="order-share-close" id="order-share-close" type="button" aria-label="Fechar">×</button>
+      <p class="eyebrow">SEU PEDIDO</p><h2 id="order-share-title">Confira suas peças</h2>
+      <p class="order-share-copy" id="order-share-copy">As fotos correspondem às cores escolhidas. Compartilhe-as junto com os detalhes do pedido.</p>
+      <div class="order-share-photos" id="order-share-photos"></div>
+      <div class="order-share-actions"><button class="button button-lime" id="share-order" type="button">Compartilhar fotos e pedido <span aria-hidden="true">↗</span></button><a class="button button-outline" id="open-whatsapp-order" target="_blank" rel="noreferrer">Continuar no WhatsApp <span aria-hidden="true">↗</span></a></div>
+      <p class="order-share-help" id="order-share-help">Se o compartilhamento de fotos não estiver disponível, baixe as imagens acima e anexe-as na conversa do WhatsApp.</p>
+    </section>
   </div>
 </body></html>
 
