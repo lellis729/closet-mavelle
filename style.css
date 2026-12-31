@@ -128,3 +128,4 @@ button:focus-visible,a:focus-visible,input:focus-visible,.product-card:focus-vis
 .hero-shop-hotspot{position:absolute;z-index:2;left:9.5%;top:87.3%;width:18%;height:max(10%,44px);transform:translateY(-50%);border-radius:999px;background:transparent;line-height:normal;cursor:pointer;touch-action:manipulation}
 .hero-shop-hotspot:focus-visible{outline:3px solid #fff;outline-offset:3px;box-shadow:0 0 0 6px var(--gold-dark)}
 @media(max-width:620px){.hero-shop-hotspot{left:9.5%;width:19%;height:44px}}
+@media(min-width:901px){.hero{max-width:1440px;margin-inline:auto}}
